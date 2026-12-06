@@ -80,4 +80,3 @@ if st.button("Hitung Estimasi", type="primary", use_container_width=True):
 
 # Footer
 st.markdown("---")
-st.markdown("Dibuat untuk tugas Pengantar Teknologi Informasi")
